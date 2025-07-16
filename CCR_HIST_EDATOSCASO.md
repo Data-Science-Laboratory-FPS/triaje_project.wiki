@@ -1,12 +1,13 @@
-Table source: Datos históricos anonimizados de los sistemas de bases de datos relacionales CCR (Centros de Coordinación en Red)
+Table source: Centros de Coordinación en Red
 
-Table purpose: Contains basic demographic information on all patients and stays.
+Table purpose: it stores the historical records of clinical and administrative data associated with demands managed in the Centros en Red system.
 
 Links to: 
 
-diag_events, lab_events, monitor_eventsonpatient_deid`.
+CCR_HIST_LLAMADAS (DEMANDAPK), CCR_HIST_DEMANDA (DEMANDAPK), CCR_HIST_ASISTENCIA (DEMANDAPK).
 
 ## Brief Summary
+The table CCR_HIST_EDATOSCASO stores the historical records of clinical and administrative data associated with demands managed in the Centros en Red system. Its purpose is to keep a detailed and traceable record of case information, even after operational data has changed or been purged.
 
 ## Table Columns 
 
