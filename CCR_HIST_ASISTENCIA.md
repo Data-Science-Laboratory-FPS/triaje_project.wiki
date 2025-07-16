@@ -11,7 +11,7 @@ The table CCR_HIST_ASISTENCIA documents the historical assistance actions relate
 
 ## Table Columns 
 
-| Column Name | Data Type | Description | Distribution |
+| Column Name | Data Type | Feature | Distribution |
 |--------------|--------------|--------------|--------------|
 | AFECTADO_ID_PK | Integer | Primary key of affected person | Unique identifier for the historical assistance record. Ensures the traceability of individual assistance actions tied to a specific demand.|
 | FK_SDEMA_PK_DEMANDA | Integer | Foreign key to demand |Foreign key referencing the demand (CCR_HIST_DEMANDA) associated with this assistance record. Establishes the relationship between the case and the affected person.|
