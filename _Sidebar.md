@@ -1,6 +1,6 @@
 * [[Home]]
 
-* Tables in triaje
+* Tables in Triaje
   + [[CCR_HIST_EDATOSCASO]]
   + [[CCR_HIST_LLAMADAS]]
   + [[CCR_HIST_DEMANDA]]
