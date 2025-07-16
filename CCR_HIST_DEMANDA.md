@@ -11,6 +11,6 @@ The CCR_HIST_DEMANDA table captures clinical, administrative, and contextual det
 
 ## Table Columns 
 
-| Column Name | Data Type | feature | Distribution |
+| Column Name | Data Type | Feature | Description |
 |--------------|--------------|--------------|--------------|
 | CONTACTOPK | Integer | Primary key of the contact table | Foreign key that references the primary key of a contact person registered in the system. This field identifies the contact person associated with the demand, who is usually the individual providing the information during the emergency call, and not necessarily the patient.|
