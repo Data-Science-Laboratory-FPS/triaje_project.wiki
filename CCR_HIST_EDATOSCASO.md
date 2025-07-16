@@ -1,8 +1,8 @@
-*Table source*: Centros de Coordinación en Red
+**Table source**: Centros de Coordinación en Red
 
-*Table purpose*: it stores the historical records of clinical and administrative data associated with demands managed in the Centros en Red system.
+**Table purpose**: it stores the historical records of clinical and administrative data associated with demands managed in the Centros en Red system.
 
-*Links to*: 
+**Links to**: 
 
 * CCR_HIST_LLAMADAS (DEMANDAPK), CCR_HIST_DEMANDA (DEMANDAPK), CCR_HIST_ASISTENCIA (DEMANDAPK).
 
