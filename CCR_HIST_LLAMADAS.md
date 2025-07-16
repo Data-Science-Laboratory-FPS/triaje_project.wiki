@@ -11,7 +11,7 @@ The table CCR_HIST_LLAMADAS contains historical information on telephone calls t
 
 ## Table Columns 
 
-| Column Name | Data Type | Description | Distribution |
+| Column Name | Data Type | Feature | Distribution |
 |--------------|--------------|--------------|--------------|
 | LLAM_ID_PK | Integer | Primary key of the demand | Primary key of the historical call record. Uniquely identifies each call stored in the historical call log. Ensures referential integrity for audits or traceability.|
 | DEMANDA_ID_PK | Integer | Primary key of the associated demand | Primary key of the associated demand. Links this call to a specific demand (medical case or incident) in the system. Acts as a foreign key to the historical demand table.|
