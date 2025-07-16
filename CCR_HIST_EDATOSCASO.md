@@ -1,0 +1,11 @@
+Table source: Datos históricos anonimizados de los sistemas de bases de datos relacionales CCR (Centros de Coordinación en Red)
+
+Table purpose: Contains basic demographic information on all patients and stays.
+
+Links to: 
+
+diag_events, lab_events, monitor_eventsonpatient_deid`.
+
+## Brief Summary
+
+## Table Columns 
