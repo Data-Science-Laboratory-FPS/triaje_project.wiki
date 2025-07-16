@@ -1,13 +1,13 @@
 **Table source**: Centros de Coordinación en Red
 
-**Table purpose**: it stores the historical records of clinical and administrative data associated with demands managed in the Centros en Red system.
+**Table purpose**: it stores the historical records of incoming calls linked to demands handled through the Centros en Red coordination system. The table ensures the traceability and integrity of call data over time, especially when operational records are modified or purged from the main system.
 
 **Links to**: 
 
-* CCR_HIST_LLAMADAS (DEMANDAPK), CCR_HIST_DEMANDA (DEMANDAPK), CCR_HIST_ASISTENCIA (DEMANDAPK).
+* CCR_HIST_EDATOSCASO (DEMANDAPK), CCR_HIST_DEMANDA (DEMANDAPK), CCR_HIST_ASISTENCIA (DEMANDAPK).
 
 ## Brief Summary
-The table CCR_HIST_EDATOSCASO stores the historical records of clinical and administrative data associated with demands managed in the Centros en Red system. Its purpose is to keep a detailed and traceable record of case information, even after operational data has changed or been purged.
+The table CCR_HIST_LLAMADAS contains historical information on telephone calls that initiated or were associated with medical demands. Each record captures key metadata such as call times, call type, comments, and vulnerability indicators. It plays a crucial role in auditing, response time analysis, and clinical coordination, offering a reliable source of historical communication data.
 
 ## Table Columns 
 
