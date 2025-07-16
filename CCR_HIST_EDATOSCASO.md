@@ -11,7 +11,7 @@ The table CCR_HIST_EDATOSCASO stores the historical records of clinical and admi
 
 ## Table Columns 
 
-| Column Name | Data Type | Description | Distribution |
+| Column Name | Data Type | Feature | Descripton |
 |--------------|--------------|--------------|--------------|
 | DEMANDAPK | Integer | Primary key of the demand | Primary Key of the Demand Record in the Historical Table. This is the internal identifier used to uniquely distinguish each historical record associated with a specific demand. It ensures referential integrity and is used in joins or version control of records.         |
 | IDDEMANDA | Integer | Alternative demand identifier | Alternative Identifier of the Demand. This field represents a business identifier used in external systems or reports to reference the demand. It may come from the operational CCR system before the historification process.      |
