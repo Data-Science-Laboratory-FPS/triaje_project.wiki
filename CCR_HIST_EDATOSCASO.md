@@ -13,13 +13,19 @@ diag_events, lab_events, monitor_eventsonpatient_deid`.
 | Column Name | Data Type | Description |
 |--------------|--------------|--------------|
 | DEMANDAPK | Fila 1, Celda 2 | Fila 1, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
-| Fila 2, Celda 1 | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| IDDEMANDA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| IDPERSONAASISTIDA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| IDTARJETASANITARIA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| IDPROVINCIA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| FECHALLAMADA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| HORALLAMADA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| HORAENTRADALLAMADA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| HORACONTESTALLAMADA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| HORASUENALLAMADA | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
+| EDAD | Fila 2, Celda 2 | Fila 2, Celda 3 |
