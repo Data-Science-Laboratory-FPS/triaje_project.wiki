@@ -1,3 +1,16 @@
+**Table source**: Centros de Coordinación en Red
+
+**Table purpose**: Final table used for analysis after merging all datasets.
+
+**Links to**: 
+
+* CCR_HIST_EDATOSCASO (DEMANDAPK), CCR_HIST_DEMANDA (DEMANDAPK), CCR_HIST_ASISTENCIA (DEMANDAPK).
+
+## Brief Summary
+This dataset contains detailed records of emergency medical demands managed by EPES-061 in Andalusia. Each entry includes identifiers, timestamps, patient data (age, sex, birthdate), resource assignments, clinical judgments, and resolution statuses. It also includes derived fields such as demand day, month, and predicted priority. The data supports operational analysis, triage optimization, and healthcare resource plannin
+
+## Table Columns 
+
 | Column Name | Data Type | Feature | Descripton |
 |--------------|--------------|--------------|--------------|
 | DEMANDAPK | Integer | Demand ID | Primary key of the demand table. Uniquely identifies each recorded demand.         |
